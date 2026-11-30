@@ -1,0 +1,5 @@
+﻿User-agent: *
+Allow: /
+
+Sitemap: https://yristbrn22.netlify.app/sitemap.xml
+
